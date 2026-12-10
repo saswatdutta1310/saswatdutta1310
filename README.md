@@ -12,7 +12,7 @@ Stacks
 Backend & Infrastructure
 <br><br>
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,docker,kubernetes,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,docker,linux&theme=dark" />
 </p>
 
 <br>
