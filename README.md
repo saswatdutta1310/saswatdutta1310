@@ -37,6 +37,9 @@ Cloud
     src="https://githubusercontent.com"
   />
 </picture>
+</div>
+
+<div align="center">
 
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-dutta-9a9588395)
