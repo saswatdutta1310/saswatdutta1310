@@ -3,14 +3,13 @@
 
  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="800">
 </div>
+<br><br>
  
 Stacks
-<br><br>
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,rust,go,sql&theme=dark" />
 </p>
 Backend & Infrastructure
-<br><br>
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,docker,kubernetes,linux&theme=dark" />
 </p>
