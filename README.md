@@ -3,6 +3,10 @@
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="800">
 <br><br>
 
+<p>
+<img src="https://skillicons.dev/icons?i=go,python,cpp,rust,ts,js,bash,sql&theme=dark" />
+</p>
+
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=saswatdutta1310&theme=tokyonight&hide_border=true&background=0d1117&stroke=1f6feb&ring=388bfd&fire=e6edf3&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" width="60%" />
