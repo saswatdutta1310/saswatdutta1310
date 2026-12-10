@@ -15,12 +15,6 @@ Backend & Infrastructure
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,docker,kubernetes,linux&theme=dark" />
 </p>
 
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=saswatdutta1310&theme=tokyonight&hide_border=true&background=0d1117&stroke=1f6feb&ring=388bfd&fire=e6edf3&currStreakLabel=58a6ff&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" width="60%" />
-
-</div>
-
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-dutta-9a9588395)
