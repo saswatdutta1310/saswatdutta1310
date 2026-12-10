@@ -6,7 +6,6 @@ Stacks
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,rust,go,sql&theme=dark" />
 </p>
-<br><br>
 Backend & Infrastructure
 <br><br>
 <p>
