@@ -4,7 +4,7 @@
 Stacks
 <br><br>
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,sql,go,rust&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,Js,ts,sql,go,rust&theme=dark" />
 </p>
 
 <div align="center">
