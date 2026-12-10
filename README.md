@@ -7,12 +7,12 @@
  
 Languages
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,python,java,cpp,ts,js,rust,go,sql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,python,java,cpp,ts,js,rust,sql&theme=dark" />
 </p>
 Backend & Infrastructure
 <br><br>
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,go,linux&theme=dark" />
 </p>
 Cloud
 <br><br>
