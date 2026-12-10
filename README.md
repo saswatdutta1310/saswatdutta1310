@@ -15,6 +15,7 @@ Backend & Infrastructure
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,docker,kubernetes,linux&theme=dark" />
 </p>
 
+<br>
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-dutta-9a9588395)
