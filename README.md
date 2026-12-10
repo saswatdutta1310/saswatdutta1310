@@ -4,7 +4,13 @@
 Stacks
 <br><br>
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,Js,ts,sql,go,rust&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,js,rust,go,sql&theme=dark" />
+</p>
+<br><br>
+Backend & Infrastructure
+<br><br>
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,docker,kubernetes,linux&theme=dark" />
 </p>
 
 <div align="center">
