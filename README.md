@@ -23,6 +23,21 @@ Cloud
 <br>
 <div align="center">
 
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://githubusercontent.com"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://githubusercontent.com"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://githubusercontent.com"
+  />
+</picture>
+
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-dutta-9a9588395)
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saswatdutta1310@gmail.com)
