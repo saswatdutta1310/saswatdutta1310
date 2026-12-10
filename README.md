@@ -5,7 +5,7 @@
 </div>
 <br><br>
  
-Stacks
+Languages
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,python,java,cpp,ts,js,rust,go,sql&theme=dark" />
 </p>
