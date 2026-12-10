@@ -7,7 +7,7 @@
  
 Stacks
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,ts,js,rust,go,sql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,python,java,cpp,ts,js,rust,go,sql&theme=dark" />
 </p>
 Backend & Infrastructure
 <br><br>
