@@ -9,7 +9,6 @@ part of the profile view. Run by .github/workflows/contributions.yml.
 
 import json
 import os
-import re
 import sys
 import urllib.parse
 import urllib.request
@@ -91,13 +90,19 @@ def main():
     with open(README, encoding="utf-8") as fh:
         readme = fh.read()
 
-    if START in readme and END in readme:
-        readme = re.sub(rf"{START}\n.*?\n{END}", block + "\n" + END, readme, flags=re.S)
+    anchor = readme.find('\n<div align="center">')
+    if anchor == -1:
+        anchor = readme.find("\n<!-- snake -->")
+    if anchor == -1:
+        anchor = len(readme)
+
+    start = readme.find(START)
+    if start != -1 and start < anchor:
+        # Replace everything from the marker to the snake block, so a stale
+        # second copy can never survive a regeneration.
+        readme = readme[:start] + block + "\n\n<!-- contributions:end -->\n" + readme[anchor:]
     else:
-        anchor = "\n<div align=\"center\">"
-        if anchor not in readme:
-            anchor = "\n<!-- snake -->"
-        readme = readme.replace(anchor, f"\n{block}\n{anchor}", 1)
+        readme = readme[:anchor] + "\n" + block + "\n\n<!-- contributions:end -->\n" + readme[anchor:]
 
     with open(README, "w", encoding="utf-8") as fh:
         fh.write(readme)
