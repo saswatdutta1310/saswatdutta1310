@@ -68,7 +68,7 @@ def line(item):
 def render(merged):
     out = [
         START,
-        f"**{len(merged)} merged pull requests** (external repos)",
+        f"**{len(merged)} merged pull requests**",
         "",
     ]
     out.extend(line(i) for i in merged)
