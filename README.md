@@ -18,7 +18,7 @@ Civic infrastructure (AegisRoad, Nagrik Samadhan, Sahayak), a cross-border payme
 [Portfolio](http://saswatdutta.tech/) · [LinkedIn](https://www.linkedin.com/in/saswat-dutta-9a9588395) · [X](https://x.com/dutta_saswat19) · [Email](mailto:saswatdutta1310@gmail.com)
 
 <!-- contributions:start -->
-**9 merged pull requests** (external repos)
+**9 merged pull requests** 
 
 - [#880 Add Telugu vocalic LL (U+0C61) to te-transliteration](https://github.com/wikimedia/jquery.ime/pull/880) · wikimedia/jquery.ime
 - [#3282 docs: point OTEP references at opentelemetry-specification](https://github.com/open-telemetry/opentelemetry-java-contrib/pull/3282) · open-telemetry/opentelemetry-java-contrib
