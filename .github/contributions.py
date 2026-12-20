@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Refresh the Contributions section in README.md from GitHub PR data.
+"""Refresh the Contributions section in README.md from merged PR data.
 
-Queries every PR authored by the configured user, drops pull requests in the
-user's own repos, and rewrites the block between the contribution markers.
-Run by .github/workflows/contributions.yml; safe to run locally with a token.
+Queries merged pull requests authored by the configured user, drops pull
+requests in the user's own repos, and rewrites the block between the
+contribution markers. Merged-only by design: open and closed PRs are not
+part of the profile view. Run by .github/workflows/contributions.yml.
 """
 
 import json
@@ -35,7 +36,7 @@ def api(path):
 
 
 def search_prs():
-    query = f"author:{USER} type:pr"
+    query = f"author:{USER} type:pr is:merged"
     items, page = [], 1
     while page <= 10:
         query_str = urllib.parse.urlencode({"q": query, "per_page": 100, "page": page})
@@ -51,21 +52,8 @@ def repo_full(item):
     return item["repository_url"].split("/repos/")[-1]
 
 
-def when(item):
-    pr = item.get("pull_request") or {}
-    return pr.get("merged_at") or pr.get("closed_at") or item["created_at"]
-
-
-def classify(item):
-    pr = item.get("pull_request") or {}
-    if pr.get("merged_at"):
-        return "merged"
-    return "open" if item["state"] == "open" else "closed"
-
-
-def fmt_date(iso):
-    dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
-    return dt.astimezone(timezone.utc).strftime("%d %b %Y")
+def merged_at(item):
+    return (item.get("pull_request") or {}).get("merged_at") or item["created_at"]
 
 
 def clean(title):
@@ -75,24 +63,16 @@ def clean(title):
 
 def line(item):
     return (f"- [#{item['number']} {clean(item['title'])}]({item['html_url']})"
-            f" · {repo_full(item)} · {fmt_date(when(item))}")
+            f" · {repo_full(item)}")
 
 
-def render(merged, opened, closed):
+def render(merged):
     out = [
         START,
-        f"**External pull requests:** {len(merged)} merged · {len(opened)} open · {len(closed)} closed",
-        "",
-        "_Own-repo pull requests excluded._",
+        f"**{len(merged)} merged pull requests** (external repos)",
         "",
     ]
-    for label, group in (("Merged", merged), ("Open", opened)):
-        out.append(f"**{label}**")
-        out.extend(line(i) for i in group)
-        out.append("")
-    out.append(f"Closed without merging: {len(closed)}")
-    while out and out[-1] == "":
-        out.pop()
+    out.extend(line(i) for i in merged)
     return "\n".join(out)
 
 
@@ -103,15 +83,10 @@ def main():
 
     items = [i for i in search_prs() if "pull_request" in i]
     mine = {i["id"] for i in items if repo_full(i).startswith(f"{USER}/")}
-    external = [i for i in items if i["id"] not in mine]
+    merged = [i for i in items if i["id"] not in mine]
+    merged.sort(key=merged_at, reverse=True)
 
-    groups = {"merged": [], "open": [], "closed": []}
-    for item in external:
-        groups[classify(item)].append(item)
-    for key in groups:
-        groups[key].sort(key=when, reverse=True)
-
-    block = render(groups["merged"], groups["open"], groups["closed"])
+    block = render(merged)
 
     with open(README, encoding="utf-8") as fh:
         readme = fh.read()
@@ -127,8 +102,7 @@ def main():
     with open(README, "w", encoding="utf-8") as fh:
         fh.write(readme)
 
-    print(f"merged={len(groups['merged'])} open={len(groups['open'])} "
-          f"closed={len(groups['closed'])} excluded_own={len(mine)}")
+    print(f"merged={len(merged)} excluded_own={len(mine)}")
     return 0
 
 
