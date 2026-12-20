@@ -1,19 +1,25 @@
 # Saswat Dutta
 
-I build tooling for systems that fail in production, and I care most about the part teams skip: what the operator sees when something breaks.
+Most failures stay invisible until someone has to debug them at 2am. I build the tools that make failure legible: delivery that survives restarts, jobs that explain themselves, and systems you can actually watch.
 
-**Now building**
+**Problems I kept hitting → what I built**
 
-- **[HookRelay](https://github.com/saswatdutta1310/HookRelay)** — self-hosted webhook delivery gateway. Events commit to Postgres before acceptance, deliveries retry with backoff into a terminal state, SSRF guards pin DNS and block private/metadata targets, outbound traffic is Standard Webhooks signed, and the console shows a per-delivery timeline with dead-letter replay. Rust, PostgreSQL, Redis, React. MIT, CI, tagged releases.
-- **[Job-Beat](https://github.com/saswatdutta1310/Job-Beat)** — cron/systemd monitoring that captures the failure window (journal, dmesg, disk) and attaches a plain-English cause to the alert instead of just saying "job failed". Rust agent, FastAPI control plane, React UI.
-- **[Aeiges.net](https://github.com/saswatdutta1310/Aeiges.net)** — Linux telemetry agent, chaos proxy and sandboxes with a Go control plane and web/TUI dashboards. Alpha; browser demo runs on simulated nodes.
-- **[portwatch](https://github.com/saswatdutta1310/portwatch)** and **[rewind](https://github.com/saswatdutta1310/rewind)** — small Rust CLIs: a localhost port/process TUI, and folder snapshots with restore.
+| Problem | Tool |
+| --- | --- |
+| Webhooks disappear on deploy and nobody knows which endpoint failed | **[HookRelay](https://github.com/saswatdutta1310/HookRelay)** — durable delivery, SSRF guards, Standard Webhooks signing, dead-letter replay |
+| A cron job dies and the alert says nothing useful | **[Job-Beat](https://github.com/saswatdutta1310/Job-Beat)** — captures the failure window and diagnoses it |
+| Need to break a network or test a sandbox on a real Linux box | **[Aeiges.net](https://github.com/saswatdutta1310/Aeiges.net)** — telemetry agent, chaos proxy and sandboxes behind a Go control plane; browser demo on simulated nodes |
+| "What's listening on this port, and can I kill it?" | **[portwatch](https://github.com/saswatdutta1310/portwatch)** — a TUI for listening ports and the processes behind them |
+| "Undo my last change" without rewriting git history | **[rewind](https://github.com/saswatdutta1310/rewind)** — snapshots and restore, git history untouched |
+| An experiment that looks like a win but isn't | **[toggletruth](https://github.com/saswatdutta1310/toggletruth)** — recomputes the statistics from your own Flagsmith data |
+
+Interface work is part of the build, not a final pass — console layouts, TUI keymaps and empty states get the same attention as the backend. All six are MIT; the newer ones have CI.
 
 **Earlier**
 
-Civic infrastructure (AegisRoad, Nagrik Samadhan, Sahayak), a cross-border payments prototype using escrow and ZK identity (Gigly), and agent-skills / OSS harness work (Anti-Skills, AutoOSS).
+Civic infrastructure (AegisRoad, Nagrik Samadhan, Sahayak), a cross-border payments prototype built on escrow and ZK identity (Gigly), and agent-skill and OSS harness work (Anti-Skills, AutoOSS).
 
-**Stack**: Rust · Go · TypeScript/React · Python · PostgreSQL · Redis · Linux
+**Elsewhere**
 
 [Portfolio](http://saswatdutta.tech/) · [LinkedIn](https://www.linkedin.com/in/saswat-dutta-9a9588395) · [X](https://x.com/dutta_saswat19) · [Email](mailto:saswatdutta1310@gmail.com)
 
