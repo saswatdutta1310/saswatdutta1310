@@ -1,60 +1,24 @@
- <div align="center">
-  <p>                            Building software, exploring systems, and learning by shipping                          </p>
+# Saswat Dutta
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/403af6cc-32fd-4026-8fb5-ae523bf899c3" width="600">
-</div>
-<br><br>
- 
-Languages
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,python,java,cpp,ts,js,rust,sql&theme=dark" />
-</p>
-Backend & Infrastructure
-<br><br>
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,go,linux&theme=dark" />
-</p>
-Cloud
-<br><br>
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker&theme=dark" />
-</p>
+I build tooling for systems that fail in production, and I care most about the part teams skip: what the operator sees when something breaks.
 
-<br>
+**Now building**
 
+- **[HookRelay](https://github.com/saswatdutta1310/HookRelay)** — self-hosted webhook delivery gateway. Events commit to Postgres before acceptance, deliveries retry with backoff into a terminal state, SSRF guards pin DNS and block private/metadata targets, outbound traffic is Standard Webhooks signed, and the console shows a per-delivery timeline with dead-letter replay. Rust, PostgreSQL, Redis, React. MIT, CI, tagged releases.
+- **[Job-Beat](https://github.com/saswatdutta1310/Job-Beat)** — cron/systemd monitoring that captures the failure window (journal, dmesg, disk) and attaches a plain-English cause to the alert instead of just saying "job failed". Rust agent, FastAPI control plane, React UI.
+- **[Aeiges.net](https://github.com/saswatdutta1310/Aeiges.net)** — Linux telemetry agent, chaos proxy and sandboxes with a Go control plane and web/TUI dashboards. Alpha; browser demo runs on simulated nodes.
+- **[portwatch](https://github.com/saswatdutta1310/portwatch)** and **[rewind](https://github.com/saswatdutta1310/rewind)** — small Rust CLIs: a localhost port/process TUI, and folder snapshots with restore.
 
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="../output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="../output/github-snake.svg"
-    />
-    <img
-      alt="github contribution grid snake animation"
-      src="../output/github-snake.svg"
-    />
-  </picture>
-</div>
+**Earlier**
 
+Civic infrastructure (AegisRoad, Nagrik Samadhan, Sahayak), a cross-border payments prototype using escrow and ZK identity (Gigly), and agent-skills / OSS harness work (Anti-Skills, AutoOSS).
+
+**Stack**: Rust · Go · TypeScript/React · Python · PostgreSQL · Redis · Linux
+
+[Blog](http://saswatdutta.tech/) · [LinkedIn](https://www.linkedin.com/in/saswat-dutta-9a9588395) · [X](https://x.com/dutta_saswat19) · [Email](mailto:saswatdutta1310@gmail.com)
 
 <div align="center">
 
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-dutta-9a9588395)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saswatdutta1310@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dutta_saswat19)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/shadiyal.1121)
+![github contribution grid snake animation](https://raw.githubusercontent.com/saswatdutta1310/saswatdutta1310/output/github-snake.svg)
 
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=saswatdutta1310&color=blueviolet&style=flat-square&label=profile+views" alt="profile views" />
-</div>
-
-
