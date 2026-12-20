@@ -15,7 +15,7 @@ Civic infrastructure (AegisRoad, Nagrik Samadhan, Sahayak), a cross-border payme
 
 **Stack**: Rust · Go · TypeScript/React · Python · PostgreSQL · Redis · Linux
 
-[Blog](http://saswatdutta.tech/) · [LinkedIn](https://www.linkedin.com/in/saswat-dutta-9a9588395) · [X](https://x.com/dutta_saswat19) · [Email](mailto:saswatdutta1310@gmail.com)
+[portfolio](http://saswatdutta.tech/) · [LinkedIn](https://www.linkedin.com/in/saswat-dutta-9a9588395) · [X](https://x.com/dutta_saswat19) · [Email](mailto:saswatdutta1310@gmail.com)
 
 <div align="center">
 
