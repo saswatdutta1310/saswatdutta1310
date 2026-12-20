@@ -2,6 +2,8 @@
 
 Most failures stay invisible until someone has to debug them at 2am. I build the tools that make failure legible: delivery that survives restarts, jobs that explain themselves, and systems you can actually watch.
 
+**Currently building:** [floor](https://github.com/saswatdutta1310/floor) — a local-first coding agent that runs a task against your repo, verifies it with your check command, and prints a Run Card and PR receipt, with a diff coach that explains the change in English or Hindi.
+
 **Problems I kept hitting → what I built**
 
 | Problem | Tool |
