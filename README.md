@@ -3,9 +3,8 @@
 Most failures stay invisible until someone has to debug them at 2am. I build the tools that make failure legible: delivery that survives restarts, jobs that explain themselves, and systems you can actually watch.
 
 <p align="center">
-
-[![saswatdutta1310 — GitOne driver licence](https://gitone.langersword.in/api/licence/saswatdutta1310)](https://gitone.langersword.in/saswatdutta1310)
- <img width="560" src="https://gitone.langersword.in/api/licence/LangerSword" alt="LangerSword — GitOne driver licence"/>
+  [![saswatdutta1310 — GitOne driver licence](https://gitone.langersword.in/api/licence/saswatdutta1310)](https://gitone.langersword.in/saswatdutta1310)
+    <img width="560" src="https://gitone.langersword.in/api/licence/LangerSword" alt="LangerSword — GitOne driver licence"/>
   </a>
 </p>
 
